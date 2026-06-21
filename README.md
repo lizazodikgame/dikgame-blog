@@ -14,6 +14,7 @@ Technology articles, software reviews, macOS resources, and digital guides.
 
 https://dikgame.to
 
+Linkedin: https://www.linkedin.com/in/lizazo-dikgame/
 ## Author
 
 Lizazo
